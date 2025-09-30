@@ -1,0 +1,33 @@
+.main {
+  border: 5px groove rgb(5, 48, 68);
+  width: 202px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.result {
+  width: 96%;
+  position: relative;
+  top: -2px;
+  background-color:steelblue;
+  color: #fff;
+}
+
+.clearBtn {
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 6px;
+  background-color:steelblue;
+}
+
+.btn {
+  background-color:steelblue;
+  width: 45.2px;
+  margin: 1px;
+}
+
+.halfBtn {
+  background-color:steelblue;
+  width: 98.5px;
+  margin-top: 5px;
+}
